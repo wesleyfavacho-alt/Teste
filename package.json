@@ -1,0 +1,37 @@
+{
+  "name": "meu-assessor-pessoal",
+  "version": "0.1.0",
+  "description": "Assessor pessoal via WhatsApp: organiza tarefas, notas, lembretes e agenda (Google Calendar) usando IA.",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "auth:google": "tsx src/scripts/googleAuthSetup.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.27.3",
+    "better-sqlite3": "^11.3.0",
+    "dotenv": "^16.4.5",
+    "google-auth-library": "^9.14.1",
+    "googleapis": "^140.0.1",
+    "node-cron": "^3.0.3",
+    "openai": "^4.63.0",
+    "pino": "^9.4.0",
+    "pino-pretty": "^11.2.2",
+    "telegraf": "^4.16.3"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/node": "^22.5.5",
+    "@types/node-cron": "^3.0.11",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
